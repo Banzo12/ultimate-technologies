@@ -7,3 +7,5 @@ body { @apply bg-bg text-[#eef2fa] font-sans antialiased overflow-x-hidden; }
 h1, h2, h3 { @apply font-display tracking-tight leading-tight; }
 :focus-visible { outline: 2px solid #6aa0ff; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+.text-gradient { background: linear-gradient(90deg, #6aa0ff, #8b5cf6 55%, #f472b6); -webkit-background-clip: text; background-clip: text; color: transparent; }

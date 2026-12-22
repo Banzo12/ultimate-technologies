@@ -5,7 +5,7 @@ const values = ["Innovation", "Integrity", "Excellence", "Reliability", "Custome
 export default function About() {
   return (
     <section id="about" className="mx-auto max-w-[1160px] scroll-mt-20 px-6 py-16">
-      <h2 className="max-w-[22ch] text-[clamp(28px,4vw,42px)] font-bold">Innovation with purpose. Technology with impact.</h2>
+      <h2 className="max-w-[22ch] text-[clamp(26px,3.4vw,36px)] font-bold">Who we are</h2>
       <div className="mt-6 grid max-w-[70ch] gap-4 text-muted">
         <p>Ultimate Technologies is an independent digital technology company dedicated to helping businesses unlock their potential through innovative digital solutions.</p>
         <p>We believe that every business deserves access to technology that makes operations easier, improves customer experiences and creates opportunities for sustainable growth.</p>

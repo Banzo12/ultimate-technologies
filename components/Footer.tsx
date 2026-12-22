@@ -4,7 +4,7 @@ import { site } from "@/data/site";
 import { services } from "@/data/services";
 import { contactEmail, hasWhatsApp, waLink } from "@/lib/contact";
 
-const company = [["Home", "/"], ["About Us", "/#about"], ["Pricing", "/#pricing"], ["Portfolio", "/#portfolio"], ["Contact", "/#contact"]];
+const company = [["Home", "/"], ["About Us", "/about"], ["Services", "/services"], ["Pricing", "/pricing"], ["Portfolio", "/portfolio"], ["Contact", "/contact"]];
 
 export default function Footer() {
   const h = "mb-3.5 font-display text-[15px] font-semibold text-[#eef2fa]";
@@ -16,7 +16,7 @@ export default function Footer() {
         <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div><Logo /><p className="mt-3.5 max-w-[30ch]">{site.slogan}</p></div>
           <div><h4 className={h}>Company</h4><ul className={ul}>{company.map(([l, href]) => <li key={l}><Link className={a} href={href}>{l}</Link></li>)}</ul></div>
-          <div><h4 className={h}>Services</h4><ul className={ul}>{services.map((s) => <li key={s.title}><Link className={a} href={`/#${s.id}`}>{s.title}</Link></li>)}</ul></div>
+          <div><h4 className={h}>Services</h4><ul className={ul}>{services.map((s) => <li key={s.title}><Link className={a} href={`/services/${s.id}`}>{s.title}</Link></li>)}</ul></div>
           <div><h4 className={h}>Contact</h4><ul className={ul}>
             <li>{contactEmail ? <a className={a} href={`mailto:${contactEmail}`}>{contactEmail}</a> : `Email: ${site.email}`}</li>
             <li>{hasWhatsApp ? <a className={a} href={waLink("Hi Ultimate Technologies")}>WhatsApp us</a> : `WhatsApp: ${site.whatsapp}`}</li>

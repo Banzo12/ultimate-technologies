@@ -6,4 +6,5 @@ export const projects: Project[] = [
   { title: "FleetTrack", category: "Mobile application", description: "A driver and job tracking app for small logistics teams.", concept: true, hue: 195 },
   { title: "SupportPilot", category: "AI solution", description: "An AI chatbot that answers common customer questions around the clock.", concept: true, hue: 270 },
   { title: "StockWise", category: "Custom software", description: "An inventory and reporting dashboard for retail businesses.", concept: true, hue: 225 },
+  { title: "Bloom Studio", category: "Social media management", description: "A monthly content package with designed posts, short videos and reporting.", concept: true, hue: 320 },
 ];

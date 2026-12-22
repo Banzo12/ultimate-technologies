@@ -1,11 +1,12 @@
 "use client";
 import { useState } from "react";
 
-const services = ["Website Development", "Mobile App Development", "AI Solutions", "Custom Software", "Business Automation", "Other"];
+const services = ["Website Development", "Mobile App Development", "AI Solutions", "Custom Software", "Business Automation", "Social Media Management", "Other"];
 const packages = ["Bronze", "Silver", "Gold", "Custom Solution", "Not Sure Yet"];
 const budgets: Record<string, string[]> = {
   "Website Development": ["Under R10,000", "R10,000 – R15,000", "R15,000 – R25,000", "R25,000+", "Not sure yet"],
   "Mobile App Development": ["Under R25,000", "R25,000 – R50,000", "R50,000+", "Not sure yet"],
+  "Social Media Management": ["Under R2,000 per month", "R2,000 – R3,500 per month", "R3,500 – R6,000 per month", "R6,000+ per month", "Not sure yet"],
 };
 const otherBudgets = ["Under R10,000", "R10,000 – R30,000", "R30,000+", "Not sure yet"];
 
